@@ -82,12 +82,11 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/supriyasinha09/REPOSITORY_NAME">
+  <a href="https://github.com/supriyasinha09/my-portfolio">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=supriyasinha09&repo=REPOSITORY_NAME&theme=tokyonight" alt="Featured Project"/>
   </a>
 </p>
 
-> Replace `REPOSITORY_NAME` with the actual GitHub repository name of your project.
 
 ---
 
@@ -108,23 +107,6 @@
 
 ---
 
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <a href="https://github.com/supriyasinha09">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=supriyasinha09&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
-  </a>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=supriyasinha09&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-</p>
-
----
 
 <p align="center">
   <i>Building, Learning and Creating — One Project at a Time. ✨</i>
