@@ -10,7 +10,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=supriyasinha09&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/supriyasinha09?label=Followers&style=flat&color=blue" alt="GitHub Followers"/>
 </p>
 
 ---
@@ -109,22 +108,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=supriyasinha09&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=supriyasinha09&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=supriyasinha09&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </p>
 
 ---
