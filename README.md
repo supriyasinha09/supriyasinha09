@@ -14,7 +14,6 @@
   <a href="https://github.com/supriyasinha09">
     <img src="https://komarev.com/ghpvc/?username=supriyasinha09&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
   </a>
-  <img src="https://img.shields.io/github/followers/supriyasinha09?label=Followers&style=flat&color=blue" alt="Followers"/>
 </p>
 
 ---
