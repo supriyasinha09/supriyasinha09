@@ -83,7 +83,7 @@
 
 <p align="center">
   <a href="https://github.com/supriyasinha09/my-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=supriyasinha09&repo=REPOSITORY_NAME&theme=tokyonight" alt="Featured Project"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=supriyasinha09&repo=my-portfolio&theme=tokyonight" alt="Featured Project"/>
   </a>
 </p>
 
