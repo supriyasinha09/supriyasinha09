@@ -1,32 +1,131 @@
-<h1 align="center">Hi 👋, I'm Supriya sinha</h1>
-<h3 align="center">Computer Science (AI) student passionate about building practical solutions, exploring emerging technologies, and turning innovative ideas into real-world projects. Interested in Web Development, Robotics and AI-driven innovation. 🚀</h3>
+# Hi 👋, I'm Supriya Sinha
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=supriyasinha09&label=Profile%20views&color=0e75b6&style=flat" alt="supriyasinha09" /> </p>
+<h3 align="center">
+  Computer Science (AI) Student | Developer | Tech Enthusiast
+</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=supriyasinha09" alt="supriyasinha09" /></a> </p>
-
-- 🔭 I’m currently working on **nagar drishti**
-
-- 🌱 I’m currently learning **Full Stack development**
-
-- 👨‍💻 All of my projects are available at [https://supriya-sinha-portfolio.vercel.app/](https://supriya-sinha-portfolio.vercel.app/)
-
-- 💬 Ask me about **Robotic & Embedded System**
-
-- 📫 How to reach me **supriyasinha93399@gmail.com**
-
-- 📄 Know about my experiences [https://supriya-sinha-portfolio.vercel.app/Supriya_Sinha_Resume.pdf](https://supriya-sinha-portfolio.vercel.app/Supriya_Sinha_Resume.pdf)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/supriya-sinha-212603379/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/supriya-sinha-212603379/" height="30" width="40" /></a>
+<p align="center">
+  Passionate about building practical solutions, exploring emerging technologies, and turning innovative ideas into real-world projects.
+  <br/>
+  Interested in Full Stack Development, Robotics, Embedded Systems and AI-driven Innovation. 🚀
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/supriyasinha09">
+    <img src="https://komarev.com/ghpvc/?username=supriyasinha09&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <img src="https://img.shields.io/github/followers/supriyasinha09?label=Followers&style=flat&color=blue" alt="Followers"/>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=supriyasinha09&show_icons=true&locale=en&layout=compact" alt="supriyasinha09" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=supriyasinha09&show_icons=true&locale=en" alt="supriyasinha09" /></p>
+## 👩‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=supriyasinha09&" alt="supriyasinha09" /></p>
+- 🔭 Currently working on **Nagar Drishti**
+- 🌱 Learning **Full Stack Development**
+- 💡 Exploring **AI, Robotics and Embedded Systems**
+- 👯 Interested in collaborating on innovative tech projects
+- 💬 Ask me about **Robotics, Embedded Systems and Web Development**
+- 📫 Reach me at **supriyasinha93399@gmail.com**
+- 🌐 Portfolio: [Visit My Portfolio](https://supriya-sinha-portfolio.vercel.app/)
+- 📄 Resume: [View My Resume](https://supriya-sinha-portfolio.vercel.app/Supriya_Sinha_Resume.pdf)
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/supriya-sinha-212603379/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/supriyasinha09" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:supriyasinha93399@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+  <a href="https://www.arduino.cc/" target="_blank">
+    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="40" height="40" alt="Arduino"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
+  </a>
+  <a href="https://www.w3.org/html/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
+  </a>
+  <a href="https://www.java.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" alt="MySQL"/>
+  </a>
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  </a>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/supriyasinha09/REPOSITORY_NAME">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=supriyasinha09&repo=REPOSITORY_NAME&theme=tokyonight" alt="Featured Project"/>
+  </a>
+</p>
+
+> Replace `REPOSITORY_NAME` with the actual GitHub repository name of your project.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=supriyasinha09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=supriyasinha09&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=supriyasinha09&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/supriyasinha09">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=supriyasinha09&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+  </a>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=supriyasinha09&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Building, Learning and Creating — One Project at a Time. ✨</i>
+</p>
